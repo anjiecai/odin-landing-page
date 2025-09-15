@@ -1,0 +1,148 @@
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+/* correct padding for all sections */
+.header,
+.hero,
+.footer {
+  padding: 0 100px;
+  background-color: #1f2937;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.header .logo,
+.hero .maintext,
+.footer {
+  color: #f9faf8;
+}
+.links,
+.hero .subtext,
+.hero .image,
+.links a {
+  color: #e5e7eb;
+}
+
+.header .logo {
+  font-size: 24px;
+}
+
+.links {
+  font-size: 18px;
+  list-style-type: none;
+  display: flex;
+  gap: 20px;
+  padding: 0px;
+}
+.links a {
+  text-decoration: none; /* remove the underline from anchor */
+}
+
+/* content section */
+.hero {
+  display: flex;
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+.hero .content {
+  margin-right: 15px;
+}
+.hero .maintext {
+  font-size: 48px;
+  font-weight: 900;
+}
+.hero .subtext {
+  font-size: 18px;
+}
+
+button {
+  color: #f9faf8;
+  background-color: #3882f6;
+  border: none;
+  padding: 8px 32px;
+  margin-top: 4px;
+  border-radius: 5px;
+}
+
+.hero .image {
+  background-color: darkgray;
+  display: flex;
+  width: 800px;
+  justify-content: center;
+  align-items: center;
+}
+
+.information {
+  padding: 50px;
+}
+.information .image {
+  border: 2px solid #3882f6;
+  height: 200px;
+  border-radius: 8px;
+}
+.information-header {
+  font-size: 36px;
+  font-weight: 900;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.tiles {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+
+.tile {
+  width: 200px;
+  font-size: 18px;
+  text-align: center;
+}
+
+.quote {
+  font-size: 36px;
+  font-weight: 300;
+  padding: 70px 150px;
+  background-color: #e5e7eb;
+  color: #1f2937;
+}
+
+.quote-content {
+  font-style: italic;
+}
+.author {
+  text-align: right;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* cal to action */
+.cta {
+  margin: 100px 100px;
+  padding: 50px 60px;
+  background-color: #3882f6;
+  color: #f9faf8;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+.cta-header {
+  font-weight: bold;
+}
+.cta-text {
+  font-size: small;
+}
+.cta-button {
+  border: 1px solid white;
+}
+
+.footer {
+  text-align: center;
+  padding: 25px;
+}
